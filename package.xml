@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Textured OBJ Importer</name>
+  <description>Import UV-mapped OBJ meshes with MTL and image textures.</description>
+  <version>0.1.0</version>
+  <date>2026-08-21</date>
+  <author email="laffranchi.marco@gmail.com">Marco Laffranchi</author>
+  <maintainer email="laffranchi.marco@gmail.com">Marco Laffranchi</maintainer>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <url type="repository" branch="main">https://github.com/mlaffran/TexturedObjImporter</url>
+  <url type="bugtracker">https://github.com/mlaffran/TexturedObjImporter/issues</url>
+  <url type="documentation">https://github.com/mlaffran/TexturedObjImporter#readme</url>
+  <url type="readme">https://raw.githubusercontent.com/mlaffran/TexturedObjImporter/main/README.md</url>
+  <icon>Resources/icons/TexturedObjImporter.svg</icon>
+  <content>
+    <workbench>
+      <name>Textured OBJ</name>
+      <classname>TexturedObjWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <icon>Resources/icons/TexturedObjImporter.svg</icon>
+      <freecadmin>1.1</freecadmin>
+      <tag>obj</tag>
+      <tag>mesh</tag>
+      <tag>texture</tag>
+    </workbench>
+  </content>
+</package>

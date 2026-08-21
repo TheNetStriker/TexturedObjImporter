@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fd3ff"/>
+      <stop offset="1" stop-color="#3584e4"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3584e4"/>
+      <stop offset="1" stop-color="#1c4f91"/>
+    </linearGradient>
+  </defs>
+  <!-- OBJ mesh -->
+  <path d="M8 18 31 7l24 11-24 12z" fill="url(#top)" stroke="#183b66" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="m8 18 23 12v27L8 44z" fill="#62a0ea" stroke="#183b66" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="m31 30 24-12v26L31 57z" fill="url(#side)" stroke="#183b66" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Texture checkerboard -->
+  <path d="m13 24 13 7v16l-13-7z" fill="#f6f5f4" stroke="#183b66" stroke-width="1.5"/>
+  <path d="m13 24 6.5 3.5v8L13 32zm6.5 11.5L26 39v8l-6.5-3.5z" fill="#f5c211"/>
+  <path d="m19.5 27.5L26 31v8l-6.5-3.5zM13 32l6.5 3.5v8L13 40z" fill="#e66100"/>
+  <!-- Import arrow -->
+  <path d="M46 28v13h-6l9 10 9-10h-6V28z" fill="#8ff0a4" stroke="#14552a" stroke-width="2" stroke-linejoin="round"/>
+</svg>
