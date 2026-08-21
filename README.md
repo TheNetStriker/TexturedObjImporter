@@ -51,6 +51,11 @@ OBJ is unitless: coordinates are imported without scaling. Texture and source
 file paths remain external, so keep the OBJ, MTL, and image files available
 when reopening a FreeCAD document.
 
+## Privacy and network access
+
+The workbench does not collect or transmit user data and makes no network
+connections. It reads only the OBJ, MTL, and image files selected by the user.
+
 ## Development
 
 The parser tests do not require FreeCAD:
