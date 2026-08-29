@@ -11,8 +11,8 @@ remains linked to its source files after saving the FreeCAD document.
 
 ### FreeCAD Addon Manager
 
-After the addon is accepted into the FreeCAD catalog, open **Tools → Addon
-Manager**, search for **Textured OBJ Importer**, and select **Install**.
+Open **Tools → Addon Manager**, search for **Textured OBJ Importer**, and
+select **Install**.
 
 ### Manual installation
 
