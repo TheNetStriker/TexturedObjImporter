@@ -7,6 +7,10 @@ Imports Wavefront OBJ geometry with its UV coordinates, MTL material library,
 and diffuse JPG/PNG texture. Geometry is rendered directly with Coin3D and
 remains linked to its source files after saving the FreeCAD document.
 
+| Untextured mesh | After import |
+| --- | --- |
+| ![Untextured OBJ mesh](docs/images/before.png) | ![Textured OBJ mesh](docs/images/after.png) |
+
 ## Install
 
 ### FreeCAD Addon Manager
