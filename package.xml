@@ -2,8 +2,8 @@
 <package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
   <name>Textured OBJ Importer</name>
   <description>Import UV-mapped OBJ meshes with MTL and image textures.</description>
-  <version>0.1.0</version>
-  <date>2026-08-21</date>
+  <version>0.1.1</version>
+  <date>2026-08-29</date>
   <author email="laffranchi.marco@gmail.com">Marco Laffranchi</author>
   <maintainer email="laffranchi.marco@gmail.com">Marco Laffranchi</maintainer>
   <license file="LICENSE">LGPL-2.1-or-later</license>
