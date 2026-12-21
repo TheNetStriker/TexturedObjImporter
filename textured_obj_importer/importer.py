@@ -4,7 +4,7 @@ from pathlib import Path
 
 import FreeCAD as App
 
-from .path_utils import doc_dir as _doc_dir, to_relative as _to_relative, to_absolute as _to_absolute
+from .path_utils import doc_dir as _doc_dir, safe_resolve as _safe_resolve, to_relative as _to_relative, to_absolute as _to_absolute
 from .view_provider import TexturedObjViewProvider
 
 
@@ -20,7 +20,7 @@ def _unique_name(document, stem):
 
 def import_textured_obj(obj_path, mtl_path=None, texture_path=None, document=None):
     """Import *obj_path* and return a persistent FreeCAD FeaturePython object."""
-    obj_path = str(Path(obj_path).expanduser().resolve())
+    obj_path = _safe_resolve(Path(obj_path).expanduser())
     if not Path(obj_path).is_file():
         raise FileNotFoundError(obj_path)
 
@@ -46,8 +46,8 @@ def import_textured_obj(obj_path, mtl_path=None, texture_path=None, document=Non
     obj.Proxy = TexturedObjFeature()
     TexturedObjViewProvider(obj.ViewObject)
     obj.ObjFile = obj_path
-    obj.MtlFile = str(Path(mtl_path).expanduser().resolve()) if mtl_path else ""
-    obj.TextureFile = str(Path(texture_path).expanduser().resolve()) if texture_path else ""
+    obj.MtlFile = _safe_resolve(Path(mtl_path).expanduser()) if mtl_path else ""
+    obj.TextureFile = _safe_resolve(Path(texture_path).expanduser()) if texture_path else ""
     obj.Scale = App.Vector(1, 1, 1)
     # recompute() causes FreeCAD to call attach() on the view provider, which
     # sets up self.root and registers the display mode.  After that we call
